@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:52:59.129748+00:00",
+  "generated_at": "2026-11-29T18:43:45.665621+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -27,7 +27,7 @@
         },
         {
           "name": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
-          "price": "839.99",
+          "price": "749.99",
           "currency": "BRL",
           "payment": "PIX",
           "url": "https://www.kabum.com.br/produto/621161/ssd-kingston-nv3-500-gb-m-2-2280-pcie-4-0-x4-nvme-leitura-5000-mb-s-gravacao-3000-mb-s-azul-snv3s-500g"
@@ -207,7 +207,7 @@
     "https://www.kabum.com.br/produto/621161/ssd-kingston-nv3-500-gb-m-2-2280-pcie-4-0-x4-nvme-leitura-5000-mb-s-gravacao-3000-mb-s-azul-snv3s-500g": {
       "2026-11-27": "749.99",
       "2026-11-28": "749.99",
-      "2026-11-29": "839.99"
+      "2026-11-29": "749.99"
     }
   },
   "offers": []
