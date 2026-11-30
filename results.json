@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:43:45.665621+00:00",
+  "generated_at": "2026-11-30T01:00:14.837759+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -13,7 +13,7 @@
       "observed_prices": [
         {
           "name": "SSD Kingston NV3, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 4000 MB/s, Azul - SNV3S/1000G",
-          "price": "999.99",
+          "price": "1149.99",
           "currency": "BRL",
           "payment": "PIX",
           "url": "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g"
@@ -159,7 +159,8 @@
       "2026-11-26": "1190.73",
       "2026-11-27": "1156.00",
       "2026-11-28": "1156.00",
-      "2026-11-29": "1156.00"
+      "2026-11-29": "1156.00",
+      "2026-11-30": "1156.00"
     },
     "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g": {
       "2026-11-09": "1149.99",
@@ -182,7 +183,8 @@
       "2026-11-26": "1149.99",
       "2026-11-27": "999.99",
       "2026-11-28": "999.99",
-      "2026-11-29": "999.99"
+      "2026-11-29": "999.99",
+      "2026-11-30": "1149.99"
     },
     "https://www.kabum.com.br/produto/632571/ssd-500gb-m-2-nvme-pcie-4-5000mb-s-leit-3000mb-s-grav-nv3-snv3s-500g-kingston": {
       "2026-11-10": "660.33",
@@ -207,7 +209,8 @@
     "https://www.kabum.com.br/produto/621161/ssd-kingston-nv3-500-gb-m-2-2280-pcie-4-0-x4-nvme-leitura-5000-mb-s-gravacao-3000-mb-s-azul-snv3s-500g": {
       "2026-11-27": "749.99",
       "2026-11-28": "749.99",
-      "2026-11-29": "749.99"
+      "2026-11-29": "749.99",
+      "2026-11-30": "749.99"
     }
   },
   "offers": []
