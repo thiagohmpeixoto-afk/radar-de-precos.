@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:56:00.363601+00:00",
+  "generated_at": "2026-12-06T07:00:17.985619+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -55,7 +55,7 @@
       "url": "https://www.amazon.com.br",
       "status": "no_structured_prices",
       "products_extracted": 0,
-      "http_status": 202,
+      "http_status": 200,
       "error": null
     },
     {
