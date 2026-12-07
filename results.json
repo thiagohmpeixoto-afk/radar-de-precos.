@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:06:25.643171+00:00",
+  "generated_at": "2026-12-07T19:00:58.485620+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -55,7 +55,7 @@
       "url": "https://www.amazon.com.br",
       "status": "no_structured_prices",
       "products_extracted": 0,
-      "http_status": 202,
+      "http_status": 200,
       "error": null
     },
     {
@@ -117,10 +117,10 @@
     {
       "store": "Lojas Colombo",
       "url": "https://www.colombo.com.br",
-      "status": "no_structured_prices",
+      "status": "connection_error",
       "products_extracted": 0,
-      "http_status": 200,
-      "error": null
+      "http_status": null,
+      "error": "The read operation timed out"
     },
     {
       "store": "Decathlon",
