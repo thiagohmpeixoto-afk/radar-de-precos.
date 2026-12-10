@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:20:43.963254+00:00",
+  "generated_at": "2026-12-10T02:37:37.355452+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -27,7 +27,7 @@
         },
         {
           "name": "SSD Kingston 1TB Nv3 M.2 Nvme PCIe 4, Leitura 6000MB/s, Gravação 4000MB/s, Ultra Rápido - Snv3s/1000g",
-          "price": "1063.99",
+          "price": "1267.43",
           "currency": "BRL",
           "payment": "PIX",
           "url": "https://www.kabum.com.br/produto/633107/ssd-kingston-1tb-padrao-nv3-m-2-2280-nvme-4-0-gen-4x4-leitura-6000-e-gravacao-4000mbps-ultra-rapido-snv3s-1000g"
@@ -55,7 +55,7 @@
       "url": "https://www.amazon.com.br",
       "status": "no_structured_prices",
       "products_extracted": 0,
-      "http_status": 200,
+      "http_status": 202,
       "error": null
     },
     {
@@ -141,7 +141,6 @@
   ],
   "kabum_pix_history": {
     "https://www.kabum.com.br/produto/633107/ssd-kingston-1tb-padrao-nv3-m-2-2280-nvme-4-0-gen-4x4-leitura-6000-e-gravacao-4000mbps-ultra-rapido-snv3s-1000g": {
-      "2026-11-09": "993.00",
       "2026-11-10": "993.00",
       "2026-11-11": "993.00",
       "2026-11-12": "993.00",
@@ -169,10 +168,10 @@
       "2026-12-06": "1103.99",
       "2026-12-07": "1103.99",
       "2026-12-08": "1063.99",
-      "2026-12-09": "1063.99"
+      "2026-12-09": "1063.99",
+      "2026-12-10": "1267.43"
     },
     "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g": {
-      "2026-11-09": "1149.99",
       "2026-11-10": "1149.99",
       "2026-11-11": "1149.99",
       "2026-11-12": "1149.99",
@@ -202,7 +201,8 @@
       "2026-12-06": "1149.99",
       "2026-12-07": "1149.99",
       "2026-12-08": "1149.99",
-      "2026-12-09": "1149.99"
+      "2026-12-09": "1149.99",
+      "2026-12-10": "1149.99"
     },
     "https://www.kabum.com.br/produto/632571/ssd-500gb-m-2-nvme-pcie-4-5000mb-s-leit-3000mb-s-grav-nv3-snv3s-500g-kingston": {
       "2026-11-10": "660.33",
@@ -237,7 +237,8 @@
       "2026-12-06": "799.99",
       "2026-12-07": "799.99",
       "2026-12-08": "799.99",
-      "2026-12-09": "799.99"
+      "2026-12-09": "799.99",
+      "2026-12-10": "799.99"
     }
   },
   "offers": []
