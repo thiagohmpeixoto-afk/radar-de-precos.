@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:02:36.368311+00:00",
+  "generated_at": "2026-12-13T21:04:20.929951+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -27,7 +27,7 @@
         },
         {
           "name": "SSD Kingston 1TB Nv3 M.2 Nvme PCIe 4, Leitura 6000MB/s, Gravação 4000MB/s, Ultra Rápido - Snv3s/1000g",
-          "price": "1195.40",
+          "price": "1267.43",
           "currency": "BRL",
           "payment": "PIX",
           "url": "https://www.kabum.com.br/produto/633107/ssd-kingston-1tb-padrao-nv3-m-2-2280-nvme-4-0-gen-4x4-leitura-6000-e-gravacao-4000mbps-ultra-rapido-snv3s-1000g"
@@ -169,7 +169,7 @@
       "2026-12-10": "1149.99",
       "2026-12-11": "1149.99",
       "2026-12-12": "1189.04",
-      "2026-12-13": "1195.40"
+      "2026-12-13": "1267.43"
     },
     "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g": {
       "2026-11-13": "1149.99",
