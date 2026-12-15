@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:06:28.190601+00:00",
+  "generated_at": "2026-12-15T13:46:16.153805+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -20,7 +20,7 @@
         },
         {
           "name": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
-          "price": "899.99",
+          "price": "799.99",
           "currency": "BRL",
           "payment": "PIX",
           "url": "https://www.kabum.com.br/produto/621161/ssd-kingston-nv3-500-gb-m-2-2280-pcie-4-0-x4-nvme-leitura-5000-mb-s-gravacao-3000-mb-s-azul-snv3s-500g"
@@ -101,10 +101,10 @@
     {
       "store": "TerabyteShop",
       "url": "https://www.terabyteshop.com.br",
-      "status": "no_structured_prices",
+      "status": "blocked_or_http_error",
       "products_extracted": 0,
-      "http_status": 200,
-      "error": null
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "store": "Kalunga",
@@ -169,10 +169,10 @@
       "2026-12-11": "1149.99",
       "2026-12-12": "1189.04",
       "2026-12-13": "1267.43",
-      "2026-12-14": "1195.40"
+      "2026-12-14": "1195.40",
+      "2026-12-15": "1195.40"
     },
     "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g": {
-      "2026-11-14": "1149.99",
       "2026-11-15": "1149.99",
       "2026-11-16": "1149.99",
       "2026-11-17": "1149.99",
@@ -202,7 +202,8 @@
       "2026-12-11": "1149.99",
       "2026-12-12": "1149.99",
       "2026-12-13": "1149.99",
-      "2026-12-14": "1149.99"
+      "2026-12-14": "1149.99",
+      "2026-12-15": "1149.99"
     },
     "https://www.kabum.com.br/produto/632571/ssd-500gb-m-2-nvme-pcie-4-5000mb-s-leit-3000mb-s-grav-nv3-snv3s-500g-kingston": {
       "2026-11-16": "660.33",
@@ -238,7 +239,8 @@
       "2026-12-11": "799.99",
       "2026-12-12": "799.99",
       "2026-12-13": "899.99",
-      "2026-12-14": "899.99"
+      "2026-12-14": "899.99",
+      "2026-12-15": "799.99"
     }
   },
   "offers": []
