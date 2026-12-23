@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:19:50.673661+00:00",
+  "generated_at": "2026-12-23T22:40:37.116666+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -77,10 +77,10 @@
     {
       "store": "Carrefour",
       "url": "https://www.carrefour.com.br",
-      "status": "no_structured_prices",
+      "status": "blocked_or_http_error",
       "products_extracted": 0,
-      "http_status": 200,
-      "error": null
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "store": "Fast Shop",
