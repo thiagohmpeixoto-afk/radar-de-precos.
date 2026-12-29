@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:43:11.631170+00:00",
+  "generated_at": "2026-12-29T23:14:31.273306+00:00",
   "minimum_discount": null,
   "maximum_price": null,
   "sources": [
@@ -26,11 +26,11 @@
           "url": "https://www.kabum.com.br/produto/621161/ssd-kingston-nv3-500-gb-m-2-2280-pcie-4-0-x4-nvme-leitura-5000-mb-s-gravacao-3000-mb-s-azul-snv3s-500g"
         },
         {
-          "name": "SSD Kingston NV3, 2TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 5000 MB/s, Azul - SNV3S/2000G",
-          "price": "2149.99",
+          "name": "SSD Adata Legend 860, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000 MB/s, Gravação: 4000 MB/s, Preto - SLEG-860-1000GCS",
+          "price": "1299.99",
           "currency": "BRL",
           "payment": "PIX",
-          "url": "https://www.kabum.com.br/produto/621163/ssd-kingston-nv3-2tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-5000-mb-s-azul-snv3s-2000g"
+          "url": "https://www.kabum.com.br/produto/703112/ssd-adata-legend-860-1tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-preto-sleg-860-1000gcs"
         }
       ]
     },
